@@ -17,7 +17,7 @@ Mandelbrot performance comparison across multiple input resolution for [**CuLab*
 This benchmark measures execution time of **Mandelbrot set computation** for different iteration counts, comparing **CuLab**, **LabVIEW**, and **CuPy**.  
 All values are in **seconds**.
 
-### [System Information](https://github.com/ngenehub/culab_examples/tree/main/Benchmarks/CuLab_Simple_Benchmarks#system-information)
+### [System Information](../README.md#system-information)
 
 ### Benchmark Results – Execution Time
 

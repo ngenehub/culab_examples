@@ -15,7 +15,7 @@
 
 The table below compares execution times for different data sizes using **CuLab**, **LabVIEW**, and **CuPy**. Each column represents the input size, and each row shows the measured execution time in seconds for the corresponding framework.
 
-### [System Information](https://github.com/ngenehub/culab_examples/tree/main/Benchmarks/CuLab_Simple_Benchmarks#system-information)
+### [System Information](../README.md#system-information)
 
 
 ### Benchmark Results – Execution Time

@@ -15,7 +15,7 @@ GEMM performance comparison across multiple input sizes for [**CuLab**](https://
 
 This benchmark measures execution time of **matrix multiplication (GEMM)** for different matrix sizes (M × N), comparing **CuLab**, **LabVIEW**, and **CuPy**.
 
-### [System Information](https://github.com/ngenehub/culab_examples/tree/main/Benchmarks/CuLab_Simple_Benchmarks#system-information)
+### [System Information](../README.md#system-information)
 
 ### Benchmark Results – Execution Time
 | Size (M × N) | 64     | 128    | 256    | 512    | 1024   | 2048   | 4096   | 8192   |
