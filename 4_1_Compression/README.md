@@ -130,6 +130,12 @@ Comprehensive GPU compression and storage I/O benchmarking suite comparing CuLab
 <br/>
 
 <p align="center">
+<img alt="Graph Report of 4_Compression_Benchmark(with File).vi (Compression Bandwidth vs Compression Ratio)" src="../_assets/4_1_Compression/4_Compression_Benchmark_Report.jpg" />
+</p>
+<div align="center"><i>Graph Report of 4_Compression_Benchmark(with File).vi (Compression Bandwidth vs Compression Ratio)</i></div>
+<br/>
+
+<p align="center">
 <img alt="Block Diagram of 4_Compression_Benchmark(with File).vi" src="https://github.com/user-attachments/assets/dad40d9d-0cfb-443a-9a0a-4aa9c627484f" />
 
 <div align="center"><i>Block Diagram of 4_Compression_Benchmark(with File).vi</i></div>
